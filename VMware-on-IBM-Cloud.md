@@ -9,6 +9,10 @@
 ## SAP Landscape
 
 ![](https://github.com/laurimcinnis/saponcloud/blob/master/sap-arch1.JPG)
+
+## SAP Landscape with Openshift and SAP Data Hub
+
+![](https://github.com/laurimcinnis/saponcloud/blob/master/sap-datahub-ocp.JPG)
 # Requirements gathering
 ## References
 ## Scripts

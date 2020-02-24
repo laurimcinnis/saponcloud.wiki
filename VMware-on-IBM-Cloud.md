@@ -1,5 +1,5 @@
 # Opening Presentation - SAP on IBM Cloud
-[Click here to discover IBM Public Cloud](IBM Cloud Platform.pptx)
+[Click HERE to learn about IBM Public Cloud](https://github.com/laurimcinnis/saponcloud/blob/master/IBM%20Cloud%20Platform.pptx)
 
 # Architectural overview
 # Requirements gathering

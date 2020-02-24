@@ -1,5 +1,5 @@
 # Opening Presentation - SAP on IBM Cloud
-Click here to read about SAP Solutions on IBM Cloud
+[Click here to discover IBM Public Cloud](IBM Cloud Platform.pptx)
 
 # Architectural overview
 # Requirements gathering
